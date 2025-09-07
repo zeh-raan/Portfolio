@@ -1,0 +1,11 @@
+/* Google Font */
+@font-face {
+    font-family: Tasa;
+    src: url('./assets/fonts/TASAExplorer-Regular.ttf');
+}
+
+@import "tailwindcss";
+
+@theme {
+    --font-tasa: Tasa;
+}
