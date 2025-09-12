@@ -7,7 +7,7 @@ import Footer from './components/Footer'
 function App() {
   return (
     // Page
-    <div className='min-h-screen font-tasa bg-white dark:bg-neutral-900 dark:text-white'>
+    <div className='min-h-screen font-tasa bg-gray-50 dark:bg-black text-gray-800 dark:text-gray-200'>
       {/* HEADER */}
       <Header />
       {/* BODY */}
